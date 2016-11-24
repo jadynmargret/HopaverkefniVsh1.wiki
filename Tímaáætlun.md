@@ -4,4 +4,4 @@
 ### 24.Nóvember  lærðum við hvernig ætti að stjórna GitHub og hvernig það virkar. Höldum áfram að breyta síðuni og finna fleiri myndir.
 
 
-Við ætlum að vera búin með síðuna fyrir 4.Des
+### Við ætlum að vera búin með síðuna fyrir 4.Des
