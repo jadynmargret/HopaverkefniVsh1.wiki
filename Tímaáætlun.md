@@ -3,5 +3,6 @@
 
 ### 24.Nóvember  lærðum við hvernig ætti að stjórna GitHub og hvernig það virkar. Höldum áfram að breyta síðuni og finna fleiri myndir.
 
+### 29. Nóvember bættum við inn videoi á síðuna og okkur finnst hún flott og erum ánægð með útkomuna.
 
 ### Við ætlum að vera búin með síðuna fyrir 4.Des
